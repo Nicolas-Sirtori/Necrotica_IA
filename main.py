@@ -1,5 +1,6 @@
 #region Materiales
 from Comprension import Menues
+
 import os
 #endregion 
 
@@ -24,6 +25,20 @@ def main():
         L=input("ingrese una nueva instrucción: ")
 #endregion
 
+def movimientos():
+    
+    
+def visual():
+    k="*"
+    z="|"
+    p=" "
+    lista=[]
+    for i in range(10):
+        for j in range(10):
+            lista.append(k)
+        lista.append("\n")
+    for item in lista:
+        print(item)
 #region clave
 main()
 #endregion
